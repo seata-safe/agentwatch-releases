@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "version": 1,
+  "note": "Rules added between app releases. Signed with the AgentWatch release key; see tools/sign.py.",
+  "command_rules": [
+    {"id": "secret.cli_token", "severity": "high", "regex": "\\b(?:gh\\s+auth\\s+token|aws\\s+configure\\s+export-credentials|gcloud\\s+auth\\s+(?:print-access-token|application-default\\s+print-access-token)|op\\s+read\\s+op://)\\b",
+     "title": "Print a login token from a CLI", "title_zh": "从命令行工具里取出登录令牌"},
+    {"id": "tamper.history_off", "severity": "medium", "regex": "\\bunset\\s+HISTFILE\\b|\\bHISTFILE=/dev/null\\b|\\bset\\s+\\+o\\s+history\\b|\\bhistory\\s+-c\\b",
+     "title": "Turn off or clear shell history", "title_zh": "关闭或清空 shell 历史记录"}
+  ],
+  "path_rules": [],
+  "disable": []
+}
