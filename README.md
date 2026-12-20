@@ -1,17 +1,21 @@
 # AgentWatch
 
-macOS 菜单栏小程序，在本机监控 AI 编程智能体（Claude Code、Codex、Cursor 等）做了什么：运行的命令、读写的文件、联网，发现危险操作就提醒。所有数据只留在本机。
+A macOS menu bar app that watches what AI coding agents (Claude Code, Codex, Cursor and others) do on your Mac: commands they run, files they read and write, and network connections. It notifies you about risky actions. Everything stays on your Mac.
 
-这个仓库只放安装包，App 里的"检查更新"也从这里下载新版本。
+This repository holds the installers only. The app's "Check for Updates" downloads new versions from here.
 
-## 安装
+## Install
 
-1. 在 [Releases](https://github.com/seata-safe/agentwatch-releases/releases/latest) 下载 `AgentWatch-<版本>.dmg`
-2. 打开 DMG，把 AgentWatch 拖到"应用程序"
-3. 第一次打开会被 macOS 拦下：双击 DMG 里的"打开安全设置"，点"仍要打开"
+1. Download `AgentWatch-<version>.dmg` from [Releases](https://github.com/seata-safe/agentwatch-releases/releases/latest)
+2. Open the DMG and drag AgentWatch onto Applications
+3. The first time, macOS blocks it: double-click "Open Security Settings" in the DMG window and click "Open Anyway"
 
-要求：M 系列芯片的 Mac，macOS 13 或更新版本。
+Requires a Mac with Apple silicon and macOS 13 or later.
 
-## 更新
+## Updates
 
-0.1.2 起，菜单里有"检查更新…"，有新版本时点一下就会下载、替换并重启。
+From 0.1.2 on, choose "Check for Updates…" in the menu. When a new version is out, click "Update to x.y.z": the app downloads, verifies, replaces itself and restarts.
+
+## Language
+
+English by default. Switch to Chinese under Language in the menu.
